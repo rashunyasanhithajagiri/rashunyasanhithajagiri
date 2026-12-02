@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm Sanhitha!
 
-<!--
-**rashunyasanhithajagiri/rashunyasanhithajagiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Student | Aspiring Developer
 
-Here are some ideas to get you started:
+I'm passionate about technology, problem-solving, and building innovative solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🤖 Exploring AI Agents & Multi-Agent Systems
+- 🔐 Interested in Cybersecurity
+- 💻 Learning Java, Python, C & Web Development
+- 🚀 Exploring hackathons and collaborative projects
+- 🌱 Always learning something new!
+
+### 🛠️ Technologies & Tools
+
+- **Languages:** C, Java, Python, JavaScript
+- **Frontend:** HTML, CSS, React
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, VS Code
+
+### 🎯 My Goals
+
+- Build real-world projects
+- Explore Artificial Intelligence
+- Improve problem-solving skills
+- Participate in hackathons
+- Contribute to open source
+
+### 📫 Connect With Me
+
+- GitHub: [@rashunyasanhithajagiri](https://github.com/rashunyasanthihajagiri)
+
+---
+
+⭐ *Learning | Building | Innovating*
