@@ -17,7 +17,7 @@ I'm passionate about technology, problem-solving, and building innovative soluti
 - **Backend:** Node.js, Express.js
 - **Database:** MySQL, MongoDB
 - **Tools:** Git, GitHub, VS Code
-- ### 💻 Languages & Technologies
+  ### 💻 Languages & Technologies
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=c,java,python,js,html,css,react,nodejs,mongodb,mysql,git,github,vscode" />
@@ -34,7 +34,11 @@ I'm passionate about technology, problem-solving, and building innovative soluti
 ### 📫 Connect With Me
 
 - GitHub: [@rashunyasanhithajagiri](https://github.com/rashunyasanthihajagiri)
+### 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rashunyasanthihajagiri&show_icons=true&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=rashunyasanthihajagiri&theme=tokyonight)
 ---
 
 ⭐ *Learning | Building | Innovating*
