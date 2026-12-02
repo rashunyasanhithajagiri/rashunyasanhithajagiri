@@ -34,10 +34,6 @@ I'm passionate about technology, problem-solving, and building innovative soluti
 ### 📫 Connect With Me
 
 - GitHub: [@rashunyasanhithajagiri](https://github.com/rashunyasanthihajagiri)
-
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rashunyasanthihajagiri&show_icons=true&theme=tokyonight)
 ---
 
 ⭐ *Learning | Building | Innovating*
