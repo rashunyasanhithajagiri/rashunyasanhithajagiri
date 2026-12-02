@@ -17,6 +17,11 @@ I'm passionate about technology, problem-solving, and building innovative soluti
 - **Backend:** Node.js, Express.js
 - **Database:** MySQL, MongoDB
 - **Tools:** Git, GitHub, VS Code
+- ### 💻 Languages & Technologies
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=c,java,python,js,html,css,react,nodejs,mongodb,mysql,git,github,vscode" />
+</p>
 
 ### 🎯 My Goals
 
